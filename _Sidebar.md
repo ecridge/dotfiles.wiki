@@ -1,2 +1,3 @@
+- [[Home]]
 - [[Dependencies]]
 - [[Steps for Updating]]

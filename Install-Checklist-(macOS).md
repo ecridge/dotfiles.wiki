@@ -27,22 +27,33 @@
 
 ### Homebrew
 
+`brew install ...`
+
 - GNU toolchain (<https://gist.github.com/xuhdev/8b1b16fb802f6870729038ce3789568f>)
 - Karabiner, Seil
 - asciinema, cowsay, dos2unix, lesspipe, node, par, rbenv, the\_silver\_searcher,
   tree
-- bashate, vint, yamllint
 
 ### Ruby
 
-Start with `rbenv install` to install a Ruby version, then use `gem install`
-for individual gems.
+Start with `rbenv install ...` to install a Ruby version, then use `gem install ...`
+for individual gems
 
 - lolcat
 - pry
 - rubocop, scss_lint
 
+### Python
+
+`pip install ...`
+
+- bashate
+- vim-vint
+- yamllint
+
 ### Node
+
+`npm install ... -g`
 
 - jsonlint
 - tslint, typescript

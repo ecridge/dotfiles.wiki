@@ -74,6 +74,7 @@ for individual gems
   Options (right click on user name in list)
 - Change the hostname to something shorter (e.g. `devbook`)
 - Create `~/bin`, and run `binsync` for the first time
+- Fix permissions in `~`, especially within `~/.ssh`
 
 ## Reference
 

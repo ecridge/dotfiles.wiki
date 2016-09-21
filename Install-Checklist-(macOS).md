@@ -3,7 +3,7 @@
 ## Resources
 
 - Droid Sans Mono font (for Terminal)
-- Dotfiles (<https://github.com/joecridge/dotfiles>)
+- Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules
 - Terminal profiles (`~/resources/macOS/*.terminal`)
 - Colour palettes (`~/resources/macOS/*.{clr,afpalette}`)
 
@@ -73,6 +73,7 @@ for individual gems
 - Change login shell to `/usr/local/bin/bash` in Users & Groups Advanced
   Options (right click on user name in list)
 - Change the hostname to something shorter (e.g. `devbook`)
+- Create `~/bin`, and run `binsync` for the first time
 
 ## Reference
 

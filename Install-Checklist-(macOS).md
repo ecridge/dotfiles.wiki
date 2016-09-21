@@ -62,3 +62,10 @@ for individual gems.
 - Change login shell to `/usr/local/bin/bash` in Users & Groups Advanced
   Options (right click on user name in list)
 - Change the hostname to something shorter (e.g. `devbook`)
+
+## Reference
+
+<img width="780" alt="Date locale" src="https://cloud.githubusercontent.com/assets/11491479/18710054/0ea0c94c-7ffb-11e6-8a6a-3e63c4384139.png">
+<img width="780" alt="Time locale" src="https://cloud.githubusercontent.com/assets/11491479/18710055/0ea2774c-7ffb-11e6-811c-bd53405f6b0d.png">
+<img width="780" alt="Calendar settings" src="https://cloud.githubusercontent.com/assets/11491479/18710057/0eb22638-7ffb-11e6-9796-8c945f141cea.png">
+<img width="780" alt="Chrome shortcuts" src="https://cloud.githubusercontent.com/assets/11491479/18710056/0ea5beb6-7ffb-11e6-9c97-f381e3c9239e.png">

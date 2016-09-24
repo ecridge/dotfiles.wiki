@@ -33,6 +33,7 @@
 - Karabiner, Seil
 - asciinema, cowsay, dos2unix, lesspipe, node, par, rbenv, the\_silver\_searcher,
   tree
+- qlcolorcode, qlstephen, qlmarkdown
 
 ### Ruby
 

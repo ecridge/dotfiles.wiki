@@ -2,7 +2,7 @@
 
 ## Resources
 
-- Droid Sans Mono font (for Terminal)
+- Droid Sans Mono for Powerline/Airline (<https://github.com/powerline/fonts>)
 - Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules
 - Terminal profiles (`~/resources/macOS/*.terminal`)
 - Colour palettes (`~/resources/macOS/*.{clr,afpalette}`)

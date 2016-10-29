@@ -42,7 +42,7 @@ for individual gems
 
 - lolcat
 - pry
-- rubocop, scss_lint
+- mdl, rubocop, scss_lint
 
 ### Python
 

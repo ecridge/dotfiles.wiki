@@ -31,8 +31,8 @@
 
 - GNU toolchain (<https://gist.github.com/xuhdev/8b1b16fb802f6870729038ce3789568f>)
 - Karabiner, Seil
-- asciinema, cowsay, dos2unix, lesspipe, node, par, rbenv, the\_silver\_searcher,
-  tree
+- asciinema, cowsay, dos2unix, fasd, fzf, lesspipe, node, par, rbenv,
+  the\_silver\_searcher, tree
 - qlcolorcode, qlstephen, qlmarkdown
 
 ### Ruby
@@ -49,6 +49,7 @@ for individual gems
 `pip install ...`
 
 - bashate
+- pygments
 - vim-vint
 - yamllint
 

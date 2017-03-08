@@ -34,6 +34,7 @@
 - asciinema, cowsay, dos2unix, fasd, fzf, lesspipe, node, par, rbenv,
   the\_silver\_searcher, tree
 - qlcolorcode, qlstephen, qlmarkdown
+- neovim/neovim/neovim
 
 ### Ruby
 
@@ -43,12 +44,14 @@ for individual gems
 - lolcat
 - pry
 - mdl, rubocop, scss_lint
+- neovim
 
 ### Python
 
 `pip install ...`
 
 - bashate
+- neovim
 - pygments
 - vim-vint
 - yamllint

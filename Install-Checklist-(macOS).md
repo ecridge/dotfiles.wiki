@@ -1,5 +1,3 @@
-**Note: Karabiner, Seil, and GPGMail do not yet work with macOS 10.12 Sierra**
-
 ## Resources
 
 - Droid Sans Mono for Powerline/Airline (<https://github.com/powerline/fonts>)

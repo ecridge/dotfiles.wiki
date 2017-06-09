@@ -36,6 +36,10 @@
 - qlcolorcode, qlstephen, qlmarkdown
 - neovim/neovim/neovim
 
+`brew cask install ...`
+
+- hyper
+
 ### Ruby
 
 Start with `rbenv install ...` to install a Ruby version, then use `gem install ...`

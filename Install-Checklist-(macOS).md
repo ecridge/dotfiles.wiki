@@ -22,21 +22,21 @@
 - [Microsoft Office](https://www.office.com/)
 - [MATLAB](https://uk.mathworks.com/products/matlab/),
   [Mathematica](https://www.wolfram.com/mathematica/)
+- [Docker](https://www.docker.com/docker-mac)
 
 ### Homebrew
 
 `brew install ...`
 
 - GNU toolchain (<https://gist.github.com/xuhdev/8b1b16fb802f6870729038ce3789568f>)
-- asciinema, cowsay, dos2unix, fasd, fzf, lesspipe, node, par, rbenv,
-  the\_silver\_searcher, tree
-- qlcolorcode, qlstephen, qlmarkdown
-- neovim/neovim/neovim
+- asciinema, cowsay, cloc, cmake, dos2unix, fasd, fzf, git-lfs, imagemagick, lesspipe,
+  lua, jq, node, par, postgresql, rbenv, redis, the\_silver\_searcher, tree
 
 `brew cask install ...`
 
 - hyper
 - karabiner-elements, hammerspoon
+- qlcolorcode, qlstephen, qlmarkdown
 
 ### Ruby
 
@@ -52,6 +52,7 @@ for individual gems
 
 `pip install ...`
 
+- awscli
 - bashate
 - neovim
 - pygments
@@ -62,8 +63,9 @@ for individual gems
 
 `npm install ... -g`
 
-- jsonlint
-- tslint, typescript
+- babel-cli, brunch, grunt-cli, gulp-cli
+- sails
+- babel-eslint, eslint, jsonlint, standard
 
 ## Other Configuration
 

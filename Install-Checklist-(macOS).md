@@ -64,7 +64,7 @@ for individual gems
 `npm install ... -g`
 
 - babel-cli, brunch, grunt-cli, gulp-cli
-- sails
+- nodemon, redis-cli, sails
 - babel-eslint, eslint, jsonlint, standard
 
 ## Other Configuration

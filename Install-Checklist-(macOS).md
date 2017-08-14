@@ -54,7 +54,7 @@ for individual gems
 
 - awscli
 - bashate
-- neovim
+- neovim (with both pip2 and pip3)
 - pygments
 - vim-vint
 - yamllint
@@ -64,7 +64,7 @@ for individual gems
 `npm install ... -g`
 
 - babel-cli, brunch, grunt-cli, gulp-cli
-- mocha, nodemon, redis-cli, sails
+- mocha, nodemon, redis-cli, sails, tern
 - babel-eslint, eslint, jsonlint, standard
 
 ## Other Configuration

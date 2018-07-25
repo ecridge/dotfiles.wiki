@@ -1,0 +1,49 @@
+This is a modified install checklist for Ubuntu 18.04 (minimal install).
+
+## Partition scheme
+
+I tend to go for something like this:
+
+```text
++-------+-----------+--------+-----------+----------------+
+| Drive | Partition | Format | Size      | Mount point    |
++-------+-----------+--------+-----------+----------------+
+| SSD   |         0 |   ext4 |     1 GiB | /boot          |
+|       |         1 |   swap |     4 GiB |                |
+|       |         2 |   ext4 | ~  50 GiB | /              | 
+|       |         3 |   ext4 |         * | /home          |
++-------+-----------+--------+-----------+----------------+
+| HDD   |         0 |   ntfs | ~ 100 GiB | /media/share   |
+|       |         1 |   ext4 | ~ 100 GiB | /media/storage |
++-------+-----------+--------+-----------+----------------+
+```
+
+## Disk encryption
+
+Full disk encryption in Ubuntu must be enabled _during install_, but (in 18.04, at least)
+there's no option to do so if you are creating a custom partition scheme.  A compromise is
+to use [eCryptfs][] to encrypt only the `/home` subtree.  Though this doesn't take advantage
+of the fact that `/home` has its own partition (see [fscrypt][] for that), it is pretty damn
+straightforward (since home folder encryption was a standard install option prior to 18.04)
+-- see [this blog post][blog post].
+
+Don't forget to switch on swap encryption too, otherwise anything that gets read into memory
+could be leaked to unencrypted storage!
+
+```bash
+sudo ecryptfs-setup-swap
+```
+
+[eCryptfs]: https://ecryptfs.org/
+[fscrypt]: https://github.com/google/fscrypt
+[blog post]: https://www.linuxuprising.com/2018/04/how-to-encrypt-home-folder-in-ubuntu.html
+
+## Firewall
+
+The `ufw` defaults are intended to be suitable for desktop users, so you just need to turn it on:
+
+```bash
+sudo ufw enable
+```
+
+Then just add exceptions as necessary for local development servers, etc.

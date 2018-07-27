@@ -47,3 +47,44 @@ sudo ufw enable
 ```
 
 Then just add exceptions as necessary for local development servers, etc.
+
+## Resources
+
+- **TODO**: source code font with ligatures
+- Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules
+
+## Applications
+
+### Ubuntu Software
+
+- Slack
+- Spotify
+
+### apt
+
+`sudo apt install ...`
+
+- cloc, curl, dos2unix, git, jq, par, silversearcher-ag, tree
+
+More involved:
+
+```bash
+# Git LFS:
+curl -s https://packagecloud.io/install/repositories/github/git-lfs/script.deb.sh | sudo bash
+sudo apt install git-lfs
+git lfs install
+
+# Ruby headers (get X.Y from `ruby --version`)
+sudo apt install rubyX.Y-dev
+
+# Node.js
+curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
+sudo apt-get install -y nodejs
+```
+
+### Ruby
+
+`sudo gem install ...`
+
+- mdl
+- neovim

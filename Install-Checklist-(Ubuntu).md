@@ -50,8 +50,8 @@ Then just add exceptions as necessary for local development servers, etc.
 
 ## Resources
 
-- **TODO**: source code font with ligatures
-- Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules
+- Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules: see README.
+- Ligaturised mono fonts: run `fc-cache -rv` for Ubuntu to pick them up.
 
 ## Applications
 
@@ -64,7 +64,7 @@ Then just add exceptions as necessary for local development servers, etc.
 
 `sudo apt install ...`
 
-- awscli, cloc, curl, dos2unix, fortunes, git, jq, par, silversearcher-ag, tree
+- awscli, cloc, curl, dos2unix, fasd, fortunes, git, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip
 
 More involved:
@@ -87,7 +87,7 @@ sudo apt-get install -y nodejs
 
 `sudo npm i -g ...`
 
-- babel-cli, typescript
+- babel-cli, typescript, neovim
 - babel-eslint, eslint, jsonlint, standard, tslint
 
 ### Python
@@ -112,6 +112,14 @@ mkdir ~/bin
 chmod 700 ~/bin ~/src
 ~/src/binsync.sh
 
+# fzf
+git clone --depth 1 https://github.com/junegunn/fzf.git ~/.fzf
+~/.fzf/install
+
+# Pathogen
+mkdir -p ~/.config/nvim/autoload
+curl -LSso ~/.config/nvim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+
 # pyenv
 curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
 ```
@@ -119,3 +127,5 @@ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer 
 ## Other configuration
 
 Cherry-pick from [here](https://github.com/joecridge/dotfiles/wiki/Install-Checklist-%28macOS%29#other-configuration).
+
+Run `:UpdateRemotePlugins` in Neovim to register Deoplete.

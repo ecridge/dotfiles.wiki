@@ -60,16 +60,42 @@ Then just add exceptions as necessary for local development servers, etc.
 - Slack
 - Spotify
 
+### Download
+
+- JetBrains Toolbox.  This is an AppImage (much like a .app package on macOS), so just
+  stick it in e.g. `/opt/jetbrains/toolbox` and execute it as necessary.  Use it to
+  install IDEA, etc.
+
 ### apt
 
 `sudo apt install ...`
 
-- awscli, cloc, curl, dos2unix, fasd, fortunes, git, neovim, jq, par, silversearcher-ag, tree
+- apt-transport-https, ca-certificates, curl, software-properties-common
+- awscli, cloc, dos2unix, fasd, fortunes, git, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip
 
 More involved:
 
 ```bash
+# Docker
+curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+sudo add-apt-repository \
+    "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+    $(lsb_release -cs) \
+    stable"
+sudo apt update
+sudo apt install docker-ce
+sudo usermod -aG docker $USER
+sudo systemctl enable docker
+
+# Docker compose
+# (Get X.Y.Z from https://github.com/docker/compose/releases/latest)
+sudo curl \
+    -L https://github.com/docker/compose/releases/download/X.Y.Z/docker-compose-$(uname -s)-$(uname -m) \
+    -o /usr/local/bin/docker-compose
+sudo chmod +x /usr/local/bin/docker-compose
+
+
 # Git LFS:
 curl -s https://packagecloud.io/install/repositories/github/git-lfs/script.deb.sh | sudo bash
 sudo apt install git-lfs
@@ -81,6 +107,11 @@ sudo apt install rubyX.Y-dev
 # Node.js
 curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
+
+# Yarn
+curl -sS https://dl.yarnpkg.com/debian/pubkey.gpg | sudo apt-key add -
+echo "deb https://dl.yarnpkg.com/debian/ stable main" | sudo tee /etc/apt/sources.list.d/yarn.list
+sudo apt-get update && sudo apt-get install yarn
 ```
 
 ### Node

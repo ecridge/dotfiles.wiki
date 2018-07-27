@@ -64,7 +64,8 @@ Then just add exceptions as necessary for local development servers, etc.
 
 `sudo apt install ...`
 
-- cloc, curl, dos2unix, git, jq, par, silversearcher-ag, tree
+- awscli, cloc, curl, dos2unix, fortunes, git, jq, par, silversearcher-ag, tree
+- bpython, bpython3, python-pip, python3-pip
 
 More involved:
 
@@ -82,9 +83,39 @@ curl -sL https://deb.nodesource.com/setup_8.x | sudo -E bash -
 sudo apt-get install -y nodejs
 ```
 
+### Node
+
+`sudo npm i -g ...`
+
+- babel-cli, typescript
+- babel-eslint, eslint, jsonlint, standard, tslint
+
+### Python
+
+`pip3 install ...`
+
+- bashate, yamllint
+- neovim (with both pip and pip3)
+
 ### Ruby
 
 `sudo gem install ...`
 
 - mdl
 - neovim
+
+## From source
+
+```bash
+# binsync
+mkdir ~/bin
+chmod 700 ~/bin ~/src
+~/src/binsync.sh
+
+# pyenv
+curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+```
+
+## Other configuration
+
+Cherry-pick from [here](https://github.com/joecridge/dotfiles/wiki/Install-Checklist-%28macOS%29#other-configuration).

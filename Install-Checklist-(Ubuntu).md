@@ -52,6 +52,17 @@ Then just add exceptions as necessary for local development servers, etc.
 
 - Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules: see README.
 - Ligaturised mono fonts: run `fc-cache -rv` for Ubuntu to pick them up.
+- GNOME Terminal profile:
+  ```bash
+  # Get UUID of default profile.
+  UUID="$(gsettings get org.gnome.Terminal.ProfilesList default | sed "s/'//g")"
+
+  # Load default profile from disk.
+  dconf load "/org/gnome/terminal/legacy/profiles:/:$UUID/" < ~/resources/linux/gruvbox_dark.profile
+
+  # Save default profile to disk.
+  dconf dump "/org/gnome/terminal/legacy/profiles:/:$UUID/" > ~/resources/linux/gruvbox_dark.profile
+  ```
 
 ## Applications
 

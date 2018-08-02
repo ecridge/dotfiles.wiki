@@ -82,7 +82,7 @@ Then just add exceptions as necessary for local development servers, etc.
 `sudo apt install ...`
 
 - apt-transport-https, ca-certificates, curl, software-properties-common
-- awscli, cloc, dos2unix, fasd, fortunes, git, neovim, jq, par, silversearcher-ag, tree
+- awscli, cloc, dos2unix, fasd, fortunes, git, i3, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip
 
 More involved:
@@ -174,3 +174,11 @@ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer 
 Cherry-pick from [here](https://github.com/joecridge/dotfiles/wiki/Install-Checklist-%28macOS%29#other-configuration).
 
 Run `:UpdateRemotePlugins` in Neovim to register Deoplete.
+
+Set i3 as the default window manager:
+
+```ini
+# /usr/share/lightdm/lightdm.conf.d/50-ubuntu.conf
+[Seat:*]
+user-session=i3
+```

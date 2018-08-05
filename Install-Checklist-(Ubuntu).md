@@ -112,6 +112,14 @@ curl -s https://packagecloud.io/install/repositories/github/git-lfs/script.deb.s
 sudo apt install git-lfs
 git lfs install
 
+
+# Google Chrome
+# First, get the `*.deb` from <https://www.google.com/chrome/>.
+# It will probably be saved at `~/Downloads/google-chrome-stable_current_amd64.deb`.
+sudo dpkg -i ~/Downloads/google-chrome-stable_current_amd64.deb
+sudb apt install -f
+
+
 # Ruby headers (get X.Y from `ruby --version`)
 sudo apt install rubyX.Y-dev
 

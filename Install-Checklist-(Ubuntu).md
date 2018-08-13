@@ -84,6 +84,12 @@ Then just add exceptions as necessary for local development servers, etc.
 
 `sudo apt install ...`
 
+> For Ubuntu 16.04, you’ll need to add these PPAs:
+> - ppa:neovim-ppa/stable
+> - ppa:aacebedo/fasd
+
+Straightforward:
+
 - apt-transport-https, ca-certificates, curl, software-properties-common
 - awscli, cloc, dos2unix, fasd, fortunes, git, i3, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip, ruby

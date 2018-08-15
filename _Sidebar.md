@@ -1,4 +1,5 @@
 - [[Home]]
 - [[Dependencies]]
 - [[Install Checklist (macOS)]]
+- [[Install Checklist (Ubuntu)]]
 - [[Steps for Updating]]

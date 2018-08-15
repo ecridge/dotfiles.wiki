@@ -191,6 +191,7 @@ curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer 
 Cherry-pick from [here](https://github.com/joecridge/dotfiles/wiki/Install-Checklist-%28macOS%29#other-configuration).
 
 Run `:UpdateRemotePlugins` in Neovim to register Deoplete.
+Run `:Helptags` in Neovim to pick up plugin documentation.
 
 Set i3 as the default window manager:
 

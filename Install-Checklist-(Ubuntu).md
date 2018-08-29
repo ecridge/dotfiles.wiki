@@ -72,7 +72,7 @@ Then just add exceptions as necessary for local development servers, etc.
 ### Ubuntu Software
 
 - Slack
-- Spotify
+- ~~Spotify~~ _Don’t Snap for this! It doesn’t actually install all of Spotify’s dependencies… Use the Debian package instead (see Spotify’s site)._
 
 ### Download
 

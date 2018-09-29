@@ -91,7 +91,8 @@ Then just add exceptions as necessary for local development servers, etc.
 Straightforward:
 
 - apt-transport-https, ca-certificates, curl, software-properties-common
-- awscli, cloc, dos2unix, fasd, fortunes, git, i3, neovim, jq, par, silversearcher-ag, tree
+- awscli, cloc, dos2unix, fasd, fortunes, git, httpie,
+i3, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip, ruby
 
 More involved:

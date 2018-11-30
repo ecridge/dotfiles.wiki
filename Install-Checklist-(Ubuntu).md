@@ -54,6 +54,8 @@ Then just add exceptions as necessary for local development servers, etc.
 - [Ligaturised mono fonts][fonts]: put them in `~/.local/share/fonts` and then run `fc-cache -rv`
   for Ubuntu to pick them up.
 - Default Xsession: add it back to `/usr/share/xsessions/`.
+- Jeo keymap: compile keymap from [source](https://github.com/joecridge/jeo) and save it as
+  `~/.config/xkb/keymap.xkm`.
 - GNOME Terminal profile:
   ```bash
   # Get UUID of default profile.
@@ -73,7 +75,7 @@ Then just add exceptions as necessary for local development servers, etc.
 ### Ubuntu Software
 
 - Slack
-- ~~Spotify~~ _Don’t Snap for this! It doesn’t actually install all of Spotify’s dependencies… Use the Debian package instead (see Spotify’s site)._
+- ~~Spotify~~ _Don’t use Snap for this! It doesn’t actually install all of Spotify’s dependencies… Use the Debian package instead (see Spotify’s site)._
 
 ### Download
 

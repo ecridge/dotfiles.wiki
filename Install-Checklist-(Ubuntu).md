@@ -185,6 +185,13 @@ curl -LSso ~/.config/nvim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
 
 # pyenv
 curl -L https://github.com/pyenv/pyenv-installer/raw/master/bin/pyenv-installer | bash
+
+# Universal ctags
+git clone https://github.com/universal-ctags/ctags.git && cd ctags
+./autogen.sh
+./configure  # --prefix=/usr/local
+make
+sudo make install
 ```
 
 ## Other configuration

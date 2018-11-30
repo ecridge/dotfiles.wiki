@@ -90,7 +90,7 @@ Then just add exceptions as necessary for local development servers, etc.
 
 Straightforward:
 
-- apt-transport-https, ca-certificates, curl, software-properties-common
+- apt-transport-https, autoconf, ca-certificates, curl, software-properties-common
 - awscli, cloc, dos2unix, fasd, fortunes, git, httpie,
 i3, neovim, jq, par, silversearcher-ag, tree
 - bpython, bpython3, python-pip, python3-pip, ruby
@@ -158,7 +158,7 @@ sudo apt install libbz2-dev libreadline-dev libssl-dev libsqlite3-dev zlib1g-dev
 `pip3 install ...`
 
 - bashate, yamllint
-- neovim (with both pip and pip3)
+- neovim (with both pip and pip3: or create dedicated neovim{2,3} venvs)
 
 ### Ruby
 

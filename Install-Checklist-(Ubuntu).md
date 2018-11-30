@@ -53,6 +53,7 @@ Then just add exceptions as necessary for local development servers, etc.
 - Dotfiles (<https://github.com/joecridge/dotfiles>), including submodules: see README.
 - [Ligaturised mono fonts][fonts]: put them in `~/.local/share/fonts` and then run `fc-cache -rv`
   for Ubuntu to pick them up.
+- Default Xsession: add it back to `/usr/share/xsessions/`.
 - GNOME Terminal profile:
   ```bash
   # Get UUID of default profile.

@@ -67,6 +67,12 @@ Then just add exceptions as necessary for local development servers, etc.
   # Save default profile to disk.
   dconf dump "/org/gnome/terminal/legacy/profiles:/:$UUID/" > ~/resources/linux/gruvbox_dark.profile
   ```
+  To get rid of the chunky header bar (which will be shown in i3):
+  ```bash
+  gsettings set org.gnome.Terminal.Legacy.Settings headerbar false
+  ```
+  This will have the effect of causing the menu bar to be shown by default instead (also in i3);
+  that can be disabled in the GUI: Preferences > General > uncheck 'Show menubar by default...'
 
 [fonts]: https://github.com/joecridge/Ligaturizer/tree/source-code-pro/output-fonts
 
